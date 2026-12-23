@@ -1,129 +1,193 @@
-![header](https://user-images.githubusercontent.com/121122397/216614878-411f6178-defa-4330-ba48-16db1cc92830.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
+  <img alt="Paridarshan Sahoo. Software Engineer and Java Backend Developer. B.Tech CSE, Data Science, class of 2026. Open to opportunities." src="./assets/header.svg" width="100%">
+</picture>
 
+## `~/about-me`
 
-<h1 align="center">
-नमस्ते (Namaste), I Am Paridarshan Sahoo!<br>
-</h1>
+I'm Paridarshan Sahoo, a Java backend developer with a B.Tech in Computer Science and Engineering (Data Science).
 
-<h1 align="center">
+I build REST APIs and microservices with Spring Boot. The parts I enjoy most are designing the database, keeping services consistent when something fails, and working out how a system should scale. I'm interested in backend engineering, distributed systems, system design and problem-solving.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Jersey+10&size=30&pause=1000&center=true&random=false&width=439&lines=Welcome+to+My+GitHub+Profile;Turning+coffee+into+code.;Pushing+Boundaries+and+Pushing+Code.;I+can+Speak+Fluent+in+Python;Let's+Connect+and+Build+Future.)](https://git.io/typing-svg)
+## `~/current-focus`
 
-</h1>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/focus-mobile.svg">
+  <img alt="Currently working on: Java backend development, Spring Boot and microservices, data structures and algorithms, system design, distributed systems." src="./assets/focus.svg" width="100%">
+</picture>
 
-<hr/>
+## `~/tech-stack`
 
-<img align="right" alt="coding" width="250" src="https://github.com/03prashantpk/03prashantpk/blob/main/assets/keep_coding.gif">
+<table>
+  <tr>
+    <td><b>Programming Languages</b></td>
+    <td>
+      <img alt="Java" src="https://img.shields.io/badge/Java-2A1D18?style=flat-square&amp;logo=openjdk&amp;logoColor=D97757">
+      <img alt="Python" src="https://img.shields.io/badge/Python-2A1D18?style=flat-square&amp;logo=python&amp;logoColor=D97757">
+      <img alt="SQL" src="https://img.shields.io/badge/SQL-2A1D18?style=flat-square">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend Development</b></td>
+    <td>
+      <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-2A1D18?style=flat-square&amp;logo=springboot&amp;logoColor=D97757">
+      <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-2A1D18?style=flat-square">
+      <img alt="Microservices" src="https://img.shields.io/badge/Microservices-2A1D18?style=flat-square">
+      <img alt="WebSocket" src="https://img.shields.io/badge/WebSocket-2A1D18?style=flat-square">
+      <img alt="JWT Authentication" src="https://img.shields.io/badge/JWT_Authentication-2A1D18?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=D97757">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2A1D18?style=flat-square&amp;logo=postgresql&amp;logoColor=D97757">
+      <img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-2A1D18?style=flat-square">
+      <img alt="Redis" src="https://img.shields.io/badge/Redis-2A1D18?style=flat-square&amp;logo=redis&amp;logoColor=D97757">
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps &amp; Cloud</b></td>
+    <td>
+      <img alt="Docker" src="https://img.shields.io/badge/Docker-2A1D18?style=flat-square&amp;logo=docker&amp;logoColor=D97757">
+      <img alt="Apache Kafka" src="https://img.shields.io/badge/Apache_Kafka-2A1D18?style=flat-square&amp;logo=apachekafka&amp;logoColor=D97757">
+      <img alt="Linux (Debian)" src="https://img.shields.io/badge/Linux_%28Debian%29-2A1D18?style=flat-square&amp;logo=debian&amp;logoColor=D97757">
+      <img alt="AWS EC2" src="https://img.shields.io/badge/AWS_EC2-2A1D18?style=flat-square">
+      <img alt="AWS S3" src="https://img.shields.io/badge/AWS_S3-2A1D18?style=flat-square">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Developer Tools</b></td>
+    <td>
+      <img alt="Git" src="https://img.shields.io/badge/Git-2A1D18?style=flat-square&amp;logo=git&amp;logoColor=D97757">
+      <img alt="GitHub" src="https://img.shields.io/badge/GitHub-2A1D18?style=flat-square&amp;logo=github&amp;logoColor=D97757">
+      <img alt="Postman" src="https://img.shields.io/badge/Postman-2A1D18?style=flat-square&amp;logo=postman&amp;logoColor=D97757">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Core Concepts</b></td>
+    <td>
+      <img alt="Data Structures and Algorithms" src="https://img.shields.io/badge/Data_Structures_and_Algorithms-2A1D18?style=flat-square">
+      <img alt="Object-Oriented Programming" src="https://img.shields.io/badge/Object--Oriented_Programming-2A1D18?style=flat-square">
+      <img alt="Distributed Systems" src="https://img.shields.io/badge/Distributed_Systems-2A1D18?style=flat-square">
+      <img alt="System Design" src="https://img.shields.io/badge/System_Design-2A1D18?style=flat-square">
+    </td>
+  </tr>
+</table>
 
-<br>
+## `~/featured-projects`
 
-### I am a Student
+<table width="100%">
+  <tr>
+    <td width="1000">
+      <h3>darshanPay: Payment Processing System</h3>
+      <p>A distributed payment platform inspired by real-world payment gateways, split into account, transaction and notification services with a web frontend.</p>
+      <p>
+        <img alt="Java" src="https://img.shields.io/badge/Java-2A1D18?style=flat-square&amp;logo=openjdk&amp;logoColor=D97757">
+        <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-2A1D18?style=flat-square&amp;logo=springboot&amp;logoColor=D97757">
+        <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2A1D18?style=flat-square&amp;logo=postgresql&amp;logoColor=D97757">
+        <img alt="Redis" src="https://img.shields.io/badge/Redis-2A1D18?style=flat-square&amp;logo=redis&amp;logoColor=D97757">
+        <img alt="Kafka" src="https://img.shields.io/badge/Kafka-2A1D18?style=flat-square&amp;logo=apachekafka&amp;logoColor=D97757">
+        <img alt="Docker" src="https://img.shields.io/badge/Docker-2A1D18?style=flat-square&amp;logo=docker&amp;logoColor=D97757">
+        <img alt="JWT" src="https://img.shields.io/badge/JWT-2A1D18?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=D97757">
+      </p>
+      <ul>
+        <li>Idempotent payments and refunds, with a per-sender Redis lock</li>
+        <li>Transactional outbox that publishes payment events to Kafka</li>
+        <li>A separate database for the account and transaction services</li>
+        <li>Email notifications driven by Kafka events</li>
+        <li>Stateless JWT authentication</li>
+      </ul>
+      <p><b>Source:</b> <a href="https://github.com/darshanPC25/payment-processing-system">payment-processing-system</a><br>
+      <b>Services:</b> <a href="https://github.com/darshanPC25/payment-processing-account-service">account</a>, <a href="https://github.com/darshanPC25/payment-processing-transaction-service">transaction</a>, <a href="https://github.com/darshanPC25/payment-processing-notification-service">notification</a>, <a href="https://github.com/darshanPC25/payment-processing-frontend">frontend</a><br>
+      <b>Screenshots:</b> <a href="https://github.com/darshanPC25/payment-processing-system#screenshots">see the app</a></p>
+    </td>
+  </tr>
+</table>
 
-<br>
+<table width="100%">
+  <tr>
+    <td width="1000">
+      <h3>Real-Time Public Transport ETA &amp; Smart Ticketing</h3>
+      <p>A public transport system that tracks buses live, predicts arrival times and handles tickets.</p>
+      <p>
+        <img alt="Java" src="https://img.shields.io/badge/Java-2A1D18?style=flat-square&amp;logo=openjdk&amp;logoColor=D97757">
+        <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-2A1D18?style=flat-square&amp;logo=springboot&amp;logoColor=D97757">
+        <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2A1D18?style=flat-square&amp;logo=postgresql&amp;logoColor=D97757">
+        <img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-2A1D18?style=flat-square">
+        <img alt="Redis" src="https://img.shields.io/badge/Redis-2A1D18?style=flat-square&amp;logo=redis&amp;logoColor=D97757">
+        <img alt="WebSocket" src="https://img.shields.io/badge/WebSocket-2A1D18?style=flat-square">
+        <img alt="JWT" src="https://img.shields.io/badge/JWT-2A1D18?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=D97757">
+        <img alt="Docker" src="https://img.shields.io/badge/Docker-2A1D18?style=flat-square&amp;logo=docker&amp;logoColor=D97757">
+      </p>
+      <ul>
+        <li>Real-time bus tracking, with live updates over WebSocket</li>
+        <li>ETA prediction</li>
+        <li>Crowd density estimation</li>
+        <li>Smart ticketing</li>
+        <li>Role-based authentication</li>
+      </ul>
+      <p><b>Source:</b> no public repository yet</p>
+    </td>
+  </tr>
+</table>
 
-- 👨‍🏭 I’m currently pursuing **B-Tech at MPEC kanpur** <br>
-- 🏫 I’m currently learning **Data Science** <br>
-- 🙌 I’m looking to collaborate on **Data Science** <br>
-- 🤔 I’m looking for help with **Data Science and Machine Learning**<br>
-- 🥅 2026 Goals: **To get Placed :)** <br>
+<table width="100%">
+  <tr>
+    <td width="1000">
+      <h3>Legal Document Management System</h3>
+      <p>A system for managing legal documents digitally, with a traceable record of every change.</p>
+      <p>
+        <img alt="Java" src="https://img.shields.io/badge/Java-2A1D18?style=flat-square&amp;logo=openjdk&amp;logoColor=D97757">
+        <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-2A1D18?style=flat-square&amp;logo=springboot&amp;logoColor=D97757">
+        <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2A1D18?style=flat-square&amp;logo=postgresql&amp;logoColor=D97757">
+        <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-2A1D18?style=flat-square">
+      </p>
+      <ul>
+        <li>Document version control</li>
+        <li>Audit trails</li>
+        <li>Chain of custody</li>
+        <li>Role-based access control</li>
+      </ul>
+      <p><b>Source:</b> no public repository yet</p>
+    </td>
+  </tr>
+</table>
 
-<!--🕵 Take a look at my repositories and let's get in touch!<br>-->
+## `~/github-stats`
 
-
-<br>
-<hr/>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/darshanpc/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/darshanpc/" height="30" width="40" /></a>
-<a href="https://www.instagram.com/pdarshan29/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/pdarshan29/" height="30" width="40" /></a>
-<a href="https://leetcode.com/darshanpc25/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/darshanpc25/" height="30" width="40" /></a>
-<a href="https://www.geeksforgeeks.org/user/darshanpc25/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="https://www.geeksforgeeks.org/user/darshanpc25/" height="30" width="40" /></a>
+<p align="center">
+  <img alt="GitHub statistics for darshanPC25" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=darshanPC25&amp;theme=date_night">
+  <img alt="Most-used languages by commits for darshanPC25" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=darshanPC25&amp;theme=date_night">
+</p>
+<p align="center">
+  <img alt="GitHub contribution streak for darshanPC25" src="https://streak-stats.demolab.com?user=darshanPC25&amp;background=170F0C&amp;border=5A3A2E&amp;stroke=5A3A2E&amp;ring=D97757&amp;fire=D97757&amp;currStreakNum=EDE6DF&amp;sideNums=EDE6DF&amp;currStreakLabel=D97757&amp;sideLabels=8FAE7E&amp;dates=A89B92&amp;disable_animations=true">
 </p>
 
+## `~/developer-activity`
 
-<!--
-```
-https://open.spotify.com/user/31gms3hlihdvvu6bwlnvzpig7qny?si=8e812ed666f24c50
-```
--->
+<p align="center">
+  <img alt="Contribution activity over the last year, with public repository count, for darshanPC25" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=darshanPC25&amp;theme=date_night">
+</p>
 
-<br>
+## `~/philosophy`
 
-### Languages & Technologies
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/philosophy-mobile.svg">
+  <img alt="Build things that solve real problems. Understand a system before scaling it. Write code the next person can maintain. Design for failure, then test for it." src="./assets/philosophy.svg" width="100%">
+</picture>
 
+## `~/connect`
 
-<hr/>
+<p>
+  <a href="https://github.com/darshanPC25"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-2A1D18?style=flat-square&amp;logo=github&amp;logoColor=D97757"></a>
+  <a href="https://www.linkedin.com/in/darshanpc"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2A1D18?style=flat-square"></a>
+  <a href="https://paridarshan-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2A1D18?style=flat-square&amp;logo=vercel&amp;logoColor=D97757"></a>
+  <a href="https://leetcode.com/darshanpc25/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-2A1D18?style=flat-square&amp;logo=leetcode&amp;logoColor=D97757"></a>
+  <a href="https://www.geeksforgeeks.org/user/darshanpc25/"><img alt="GeeksforGeeks" src="https://img.shields.io/badge/GeeksforGeeks-2A1D18?style=flat-square&amp;logo=geeksforgeeks&amp;logoColor=D97757"></a>
+  <a href="mailto:goodparidarshan@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-2A1D18?style=flat-square&amp;logo=gmail&amp;logoColor=D97757"></a>
+</p>
 
-<img align="left" alt="HTML5" width="40px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="40px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="40px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="Python" width="40px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />
-<img align="left" alt="C++" width="40px" src="https://user-images.githubusercontent.com/42747200/46140125-da084900-c26d-11e8-8ea7-c45ae6306309.png" />
-<img align="left" alt="C" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/1200px-C_Programming_Language.svg.png" />
-<!--<img align="left" alt="PHP" width="40px" src="https://www.php.net/images/logos/new-php-logo.svg" />-->
-<img align="left" alt="Mysql" width="40px" src="https://www.mysql.com/common/logos/logo-mysql-170x115.png" />
-<!--<img align="left" alt="SCSS" width="40px" src="https://sass-lang.com/assets/img/styleguide/seal-color-aef0354c.png" />-->
-<!--<img align="left" alt="Selenium" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Selenium_Logo.png/220px-Selenium_Logo.png" />-->
-<!--<img align="left" alt="Jquery" width="40px" src="https://openjsf.org/wp-content/uploads/sites/84/2019/10/jquery-logo-vertical_large_square.png" />-->
-
-<br><br>
-
-### Tools & Softwares
-
-<hr/>
-
-<img align="left" alt="Visual Studio Code" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="GitHub Desktop" width="40px" src="https://static.techspot.com/images2/downloads/topdownload/2021/04/2021-04-07-ts3_thumbs-8ba.png" />
-<img align="left" alt="Terminal" width="40px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-<img align="left" alt="GitBash" width="40px" src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" />
-<!--<img align="left" alt="Wordpress" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Wordpress_Blue_logo.png/1200px-Wordpress_Blue_logo.png" />-->
-<img align="left" alt="Orcle 10g" width="40px" src="https://i.pinimg.com/236x/e3/b7/9d/e3b79dd42a03cbb6f658ae3efc5e3d5c--oracle-g-bangs.jpg" />
-<img align="left" alt="Bootstrap" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/2560px-Bootstrap_logo.svg.png" />
-<img align="left" alt="Pycharm" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/PyCharm_Icon.svg/1200px-PyCharm_Icon.svg.png" />
-<img align="left" alt="Ubuntu" width="40px" src="https://assets.ubuntu.com/v1/57a889f6-ubuntu-logo112.png" />
-<br><br><br>
-
-### Learning Sources
-
-<hr/>
-
-<img align="left" alt="Google" width="100px" src="https://github.com/03prashantpk/03prashantpk/blob/main/assets/google-2015-google-new-google-icon.svg" />
-<img align="left" alt="W3school" width="60px" src="https://github.com/03prashantpk/03prashantpk/blob/main/assets/w3school.png" />
-<img align="left" alt="gfg" width="90px" src="https://github.com/03prashantpk/03prashantpk/blob/main/assets/geeksforgeeks-17.png" />
-<img align="left" alt="Udemy" width="60px" src="https://github.com/03prashantpk/03prashantpk/blob/main/assets/udemy.webp" />
-<img align="left" alt="Codepen" width="60px" src="https://github.com/03prashantpk/03prashantpk/blob/main/assets/social-32-512.webp" />
-<img align="left" alt="YouTube" width="60px" src="https://github.com/03prashantpk/03prashantpk/blob/main/assets/youtube.webp" />
-<img align="left" alt="coursera" width="90px" src="https://github.com/03prashantpk/03prashantpk/blob/main/assets/coursera_logo_icon.png" />
-
-<br><br><br><br>
-
-### Github Stats:
-
-<hr/>
-<br>
-
-<img align="right" width="270" src="https://octodex.github.com/images/daftpunktocat-thomas.gif">
-<img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=darshanpc25&layout=compact&theme=blue-green" />
-
-<!--[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=arifakhtar51&theme=tokyonight_duo&dates=28DDB7&fire=DD2727&sideLabels=DD7F19&ring=12B6DD&currStreakNum=DD2727&border=65EAD0B7)](https://git.io/streak-stats)-->
-
-<a hraf="https://www.linkedin.com/in/darshanpc/">
-
-![](https://activity-graph.herokuapp.com/graph?username=arifakhtar51&theme=github)
-
-</a>
-
-<hr/>
-
-<a hraf="https://www.linkedin.com/in/darshanpc/">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Jersey+10&pause=1000&color=FDB60D&random=false&width=439&lines=Thanks+For+Visiting+My+Profile+!!)](https://git.io/typing-svg)
-
-</a>
-
-<a hraf="https://www.linkedin.com/in/darshanpc/">
-  
-![](https://github.com/03prashantpk/03prashantpk/blob/main/assets/footer3.png)
-
-</a>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/footer-mobile.svg">
+  <img alt="Thanks for visiting my profile." src="./assets/footer.svg" width="100%">
+</picture>

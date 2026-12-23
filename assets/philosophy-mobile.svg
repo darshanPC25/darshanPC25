@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="198" viewBox="0 0 400 198" role="img" aria-labelledby="t d">
+<title id="t">Developer philosophy</title><desc id="d">Build things that solve real problems. Understand a system before scaling it. Write code the next person can maintain. Design for failure, then test for it.</desc>
+<rect width="400" height="198" rx="8" fill="#170F0C"/>
+<rect x="8" y="14" width="384" height="176" rx="6" fill="none" stroke="#D97757" stroke-width="1.5"/>
+<rect x="26" y="4" width="133.60000000000002" height="20" fill="#170F0C"/>
+<g font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace">
+<text x="34" y="19" fill="#D97757" font-size="14" textLength="117.60000000000001" lengthAdjust="spacingAndGlyphs">philosophy.txt</text>
+<text x="26" y="54" fill="#D97757" font-size="15" font-weight="700"><tspan fill="#8FAE7E">$</tspan> cat philosophy.txt</text><text x="26" y="86" fill="#EDE6DF" font-size="15" >Build things that solve real problems.</text><text x="26" y="113" fill="#EDE6DF" font-size="15" >Understand a system before scaling it.</text><text x="26" y="140" fill="#EDE6DF" font-size="15" >Write code the next person can maintain.</text><text x="26" y="167" fill="#EDE6DF" font-size="15" >Design for failure, then test for it.</text>
+</g>
+</svg>
