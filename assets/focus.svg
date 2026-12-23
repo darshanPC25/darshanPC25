@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="225" viewBox="0 0 880 225" role="img" aria-labelledby="t d">
 <title id="t">Current focus</title><desc id="d">Java Backend Development Spring Boot &amp; Microservices Data Structures &amp; Algorithms System Design Distributed Systems</desc>
-<rect width="880" height="225" rx="8" fill="#170F0C"/>
+<rect width="880" height="225" rx="8" fill="#0D1117"/>
 <rect x="8" y="14" width="864" height="203" rx="6" fill="none" stroke="#D97757" stroke-width="1.5"/>
-<rect x="26" y="4" width="184" height="20" fill="#170F0C"/>
+<rect x="26" y="4" width="184" height="20" fill="#0D1117"/>
 <g font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace">
 <text x="34" y="19" fill="#D97757" font-size="14" textLength="168" lengthAdjust="spacingAndGlyphs">currently_working_on</text>
-<text x="34" y="54" fill="#D97757" font-size="16" font-weight="700"><tspan fill="#8FAE7E">$</tspan> cat focus.txt</text><text x="34" y="86" fill="#EDE6DF" font-size="16" ><tspan fill="#D97757">&gt;</tspan> Java Backend Development</text><text x="34" y="113" fill="#EDE6DF" font-size="16" ><tspan fill="#D97757">&gt;</tspan> Spring Boot &amp; Microservices</text><text x="34" y="140" fill="#EDE6DF" font-size="16" ><tspan fill="#D97757">&gt;</tspan> Data Structures &amp; Algorithms</text><text x="34" y="167" fill="#EDE6DF" font-size="16" ><tspan fill="#D97757">&gt;</tspan> System Design</text><text x="34" y="194" fill="#EDE6DF" font-size="16" ><tspan fill="#D97757">&gt;</tspan> Distributed Systems</text>
+<text x="34" y="54" fill="#D97757" font-size="16" font-weight="700"><tspan fill="#8FAE7E">$</tspan> cat focus.txt</text><text x="34" y="86" fill="#E6EDF3" font-size="16" ><tspan fill="#D97757">&gt;</tspan> Java Backend Development</text><text x="34" y="113" fill="#E6EDF3" font-size="16" ><tspan fill="#D97757">&gt;</tspan> Spring Boot &amp; Microservices</text><text x="34" y="140" fill="#E6EDF3" font-size="16" ><tspan fill="#D97757">&gt;</tspan> Data Structures &amp; Algorithms</text><text x="34" y="167" fill="#E6EDF3" font-size="16" ><tspan fill="#D97757">&gt;</tspan> System Design</text><text x="34" y="194" fill="#E6EDF3" font-size="16" ><tspan fill="#D97757">&gt;</tspan> Distributed Systems</text>
 </g>
 </svg>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="117" viewBox="0 0 400 117" role="img" aria-labelledby="t d">
 <title id="t">Closing message</title><desc id="d">Thanks for visiting my profile.</desc>
-<rect width="400" height="117" rx="8" fill="#170F0C"/>
+<rect width="400" height="117" rx="8" fill="#0D1117"/>
 <rect x="8" y="14" width="384" height="95" rx="6" fill="none" stroke="#D97757" stroke-width="1.5"/>
-<rect x="26" y="4" width="74.80000000000001" height="20" fill="#170F0C"/>
+<rect x="26" y="4" width="74.80000000000001" height="20" fill="#0D1117"/>
 <g font-family="ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace">
 <text x="34" y="19" fill="#D97757" font-size="14" textLength="58.800000000000004" lengthAdjust="spacingAndGlyphs">session</text>
-<text x="26" y="54" fill="#EDE6DF" font-size="15" >Thanks for visiting my profile.</text><text x="26" y="86" fill="#D97757" font-size="15" font-weight="700"><tspan fill="#8FAE7E">$</tspan> exit</text><rect x="88" y="73" width="9" height="16" fill="#D97757"/>
+<text x="26" y="54" fill="#E6EDF3" font-size="15" >Thanks for visiting my profile.</text><text x="26" y="86" fill="#D97757" font-size="15" font-weight="700"><tspan fill="#8FAE7E">$</tspan> exit</text><rect x="88" y="73" width="9" height="16" fill="#D97757"/>
 </g>
 </svg>
